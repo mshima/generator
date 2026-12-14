@@ -80,7 +80,7 @@
     "@vitest/coverage-v8": "^4.1.5",
     "@yeoman/adapter": "^4.0.2",
     "@yeoman/eslint": "1.1.0",
-    "@yeoman/transform": "^2.1.1",
+    "@yeoman/transform": "^3.0.0",
     "@yeoman/types": "^1.11.0",
     "cpy-cli": "^7.0.0",
     "ejs": "^5.0.2",
